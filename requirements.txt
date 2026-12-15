@@ -1,0 +1,12 @@
+# Dependencies of EE-RANsim (Python >= 3.10)
+# Install with: pip install -r requirements.txt
+#
+# Minimum versions required by the functions used in the code:
+# - numpy 1.22: `method` argument of `numpy.percentile`
+# - scipy 1.10: `scipy.interpolate.make_smoothing_spline`
+# - pandas 2.0: reductions over all axes of a DataFrame (`axis=None`)
+# - matplotlib 3.5: tick labels set with `Axes.set_xticks`/`set_yticks`
+numpy>=1.22
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.5

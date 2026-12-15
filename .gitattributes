@@ -1,2 +1,19 @@
-# Auto detect text files and perform LF normalization
+# Perform LF normalization
 * text=auto
+
+# Text files
+*.py    text diff=python
+*.md    text diff=markdown
+*.txt   text
+*.yml   text
+*.cff   text
+
+# Data files
+*.csv   text eol=lf
+
+# Binary files
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.xlsx  binary
+*.zip   binary

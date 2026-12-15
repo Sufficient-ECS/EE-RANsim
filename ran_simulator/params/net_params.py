@@ -60,7 +60,7 @@ def build_net_params(params: dict) -> NETparamsInput:
 def resolve_net_params(net_input: NETparamsInput, n_sect: int, n_ring: int) -> NETparams:
     """Resolve network deployment configuration.
 
-    Derive `Nbs` from the hexagonal network layout.
+    Derive `Nbs` from the network layout.
 
     Parameters
     ----------
@@ -69,8 +69,7 @@ def resolve_net_params(net_input: NETparamsInput, n_sect: int, n_ring: int) -> N
     n_sect : int
         Number of sectors per base station (from the BS input), used to derive `Nbs`.
     n_ring : int
-        Number of rings of the simulated hexagonal network layout (from the
-        SIMU input), used to derive `Nbs`.
+        Number of rings of the simulated network layout (from the SIMU input), used to derive `Nbs`.
 
     Returns
     -------

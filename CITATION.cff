@@ -1,0 +1,39 @@
+# Citation metadata of EE-RANsim (Citation File Format 1.2.0, https://citation-file-format.github.io)
+cff-version: 1.2.0
+message: >-
+  If you use EE-RANsim in your work, please cite the software as below.
+type: software
+title: "Environmentally-Extended Radio Access Network simulator (EE-RANsim)"
+authors:
+  - family-names: "Golard"
+    given-names: "Louis"
+    email: "louis.golard@uclouvain.be"
+    affiliation: "ICTEAM/UCLouvain"
+    orcid: "https://orcid.org/0000-0001-9811-2147"
+  - family-names: "Bol"
+    given-names: "David"
+    email: "david.bol@uclouvain.be"
+    affiliation: "ICTEAM/UCLouvain"
+    orcid: "https://orcid.org/0000-0002-2678-1613"
+  - family-names: "Louveaux"
+    given-names: "Jérôme"
+    email: "jerome.louveaux@uclouvain.be"
+    affiliation: "ICTEAM/UCLouvain"
+    orcid: "https://orcid.org/0000-0003-2557-1857"
+version: "1.0"
+date-released: "2026-XX-XX"
+doi: "[DATAVERSE DOI]"
+repository-code: "https://github.com/sufficient-ecs/ee-ransim"
+license: GPL-3.0-or-later
+keywords:
+  - 4G
+  - 5G
+  - radio access network
+  - base station
+  - system-level simulator
+  - quality of service
+  - power consumption
+  - energy efficiency
+  - environmental impacts
+  - life cycle assessment
+  - techno-environmental performance
