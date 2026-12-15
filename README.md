@@ -25,6 +25,11 @@ UEs. Therefore, BSs at specific locations and heterogeneous networks are not mod
 
 ### General architecture
 
+<p align="center">
+  <img src="documentation/figures/integrated_ran_model.svg" width="750"
+       alt="General architecture of EE-RANsim: network model and base station models, with their inputs and outputs">
+</p>
+
 The integrated simulator combines four models, each implemented separately:
 
 - the **network model** randomly activates UEs across the network, applies the power saving
@@ -38,10 +43,14 @@ The integrated simulator combines four models, each implemented separately:
 - the **life-cycle environmental impact model** computes the environmental impacts of the BS over
   its entire life cycle (including production, distribution, use, and end-of-life stages).
 
+The communication performance, power consumption and life-cycle environmental impact models together
+form the base station model, while the traffic model of the network model determines the physical
+resource load.
+
 The *physical resource load* links the network model to the communication and power models. In each
 subframe, a sector is loaded when it serves at least one active UE: the loaded sectors of the
-network interfere with the UEs of the central BS, and the load of its own sectors determines its
-power consumption.
+network interfere with the UEs of the central BS, degrading its QoS, and the per-sector loads of the
+central BS determines its power consumption.
 
 The code follows a *functional style*: each model is a set of functions operating on immutable
 parameter and result dataclasses. Each model can thus also be used independently of the integrated
